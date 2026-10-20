@@ -12,7 +12,8 @@
     "astro": "astro",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "astro check"
+    "check": "astro check",
+    "deploy:zip": "npm run build && rm -f sitio.zip && cd dist && zip -rq ../sitio.zip . -x \"*.DS_Store\" && cd .. && echo \"sitio.zip listo para subir a cPanel\""
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
