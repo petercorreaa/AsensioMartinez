@@ -282,6 +282,18 @@ const jsonLd = {
     color: var(--color-navy-900);
   }
 
+  /*
+    Imágenes dentro del cuerpo (placas de la nota). Borde fino porque muchas
+    placas son de fondo blanco y, sin él, se funden con la página.
+  */
+  .article-body img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-block: 12px;
+    border: 1px solid var(--color-line);
+  }
+
   .article-body hr {
     margin-block: 32px;
     border: none;
